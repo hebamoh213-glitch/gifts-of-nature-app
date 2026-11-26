@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Our World Resources</string>
+    <string name="unit_badge">UNIT 5</string>
+    <string name="unit_title">OUR WORLD, OUR RESOURCES</string>
+    <string name="unit_subtitle">Primary 5 Interactive English Explorer • الصف الخامس الابتدائي</string>
+    <string name="lesson1_tag">LESSON 1</string>
+    <string name="lesson1_title">THE GIFTS OF NATURE</string>
+    <string name="lesson1_ar">هبات الطبيعة</string>
+    <string name="lesson2_tag">LESSON 2</string>
+    <string name="lesson2_title">METALS AND MINERALS IN OUR WORLD</string>
+    <string name="lesson2_ar">المعادن والثروات المعدنية في عالمنا</string>
+    <string name="home_label">Home</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="try_again">Try Again</string>
+    <string name="restart">Restart</string>
+    <string name="correct_feedback">Correct! Great job!</string>
+    <string name="incorrect_feedback">Not quite! Check the correct answer below.</string>
+</resources>

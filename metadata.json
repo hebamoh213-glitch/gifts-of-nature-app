@@ -1,0 +1,6 @@
+{
+  "name": "Our World Resources",
+  "description": "Interactive Primary 5 English educational app for Unit 5: Our World, Our Resources with two separate modules for Lesson 1 (The Gifts of Nature) and Lesson 2 (Metals and Minerals in Our World).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
